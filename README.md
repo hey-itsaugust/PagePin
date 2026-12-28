@@ -24,6 +24,12 @@ No account, database or paid API is required. Document processing stays on your 
 
 See the [setup and usage guide](docs/guide.md) for local setup, Vercel hosting and test instructions. The app is static and can be hosted from the included `dist/` directory.
 
+## Support the project
+
+This tool is free and open-source. If it’s useful to you and you’d like to support future projects, buying a flower is entirely optional.
+
+<a href="https://www.buymeacoffee.com/itsaugust"><img src="dist/support-flower.svg" alt="Buy me a flower — support August" width="148"></a>
+
 Made by [August](https://github.com/hey-itsaugust) with the assistance of AI.
 
 Released under the [MIT license](LICENSE). Bundled libraries and fonts retain their [third-party notices](dist/vendor/NOTICES.txt).
