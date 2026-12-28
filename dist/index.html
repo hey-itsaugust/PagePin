@@ -12,7 +12,17 @@
     <link rel="stylesheet" href="workspace.css" />
     <script src="vendor/lucide.min.js"></script>
     <script type="module" src="workspace.mjs"></script>
-  </head>
+  
+<style>
+  .support-flower { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; max-width: 100%; min-height: 44px; text-decoration: none; border-radius: 8px; }
+  .support-flower img { display: block; width: 148px; max-width: 100%; height: auto; }
+  .support-flower:hover { opacity: .92; }
+  .support-flower:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  @media print { .support-flower, .support-flower-footer { display: none !important; } }
+  header .support-flower img { width: 136px; }
+  @media (max-width: 1160px) { header { height: auto; min-height: 72px; flex-wrap: wrap; padding-block: 8px; } }
+</style>
+</head>
   <body>
     <header>
       <strong><img src="pin.svg" alt="" />PagePin</strong
@@ -30,6 +40,7 @@
       <button class="primary" id="new">
         <i data-lucide="plus"></i>New comparison
       </button>
+      <a class="support-flower" href="https://www.buymeacoffee.com/itsaugust" target="_blank" rel="noopener noreferrer" aria-label="Buy me a flower — support August (opens a new tab)"><img src="support-flower.svg" alt="Buy me a flower" width="148" height="40"></a>
     </header>
     <div class="layout">
       <aside>
