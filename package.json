@@ -1,0 +1,13 @@
+{
+  "name": "pagepin",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/verify.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

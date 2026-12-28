@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; font-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>PagePin · Bundle comparison</title>
+    <link rel="icon" href="pin.svg" />
+    <link rel="stylesheet" href="workspace.css" />
+    <script src="vendor/lucide.min.js"></script>
+    <script type="module" src="workspace.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <strong><img src="pin.svg" alt="" />PagePin</strong
+      ><span class="rule"></span
+      ><button id="project">
+        <span id="name">Hartwell v. Mason</span
+        ><i data-lucide="chevron-down"></i></button
+      ><small id="demo">Demo case</small>
+      <div class="spacer"></div>
+      <button id="privacy"><i data-lucide="shield-check"></i>Local only</button
+      ><span class="rule"></span>
+      <button id="save" class="border">
+        <i data-lucide="save"></i>Save project
+      </button>
+      <button class="primary" id="new">
+        <i data-lucide="plus"></i>New comparison
+      </button>
+    </header>
+    <div class="layout">
+      <aside>
+        <div class="indexhead">
+          <h1>Evidence index <span id="count"></span></h1>
+          <label class="search"
+            ><i data-lucide="search"></i
+            ><input
+              id="query"
+              type="search"
+              placeholder="Search evidence…"
+              aria-label="Search evidence"
+          /></label>
+          <div class="between">
+            <label class="filter"
+              ><i data-lucide="list-filter"></i
+              ><select id="filter" aria-label="Filter evidence">
+                <option>All statuses</option>
+                <option>Unchanged</option>
+                <option>Moved</option>
+                <option>Changed</option>
+                <option>Missing</option>
+                <option>Ambiguous</option>
+                <option>Unreviewed</option>
+                <option>Confirmed</option>
+                <option>Referenced</option></select
+              ><i data-lucide="chevron-down"></i></label
+            ><button id="refs">
+              <i data-lucide="bookmark-plus"></i>References
+            </button>
+          </div>
+        </div>
+        <div id="list"></div>
+        <div id="progress"></div>
+      </aside>
+      <main>
+        <nav>
+          <button id="compare" class="active">
+            <i data-lucide="columns-2"></i>Compare</button
+          ><button id="map">
+            <i data-lucide="git-compare-arrows"></i>Movement map
+          </button>
+          <div class="spacer"></div>
+          <button class="border" id="export">
+            <i data-lucide="download"></i>Export report
+          </button>
+        </nav>
+        <div id="viewer">
+          <div class="tools">
+            <button id="prev" title="Previous evidence">
+              <i data-lucide="chevron-left"></i></button
+            ><span id="position"></span
+            ><button id="next" title="Next evidence">
+              <i data-lucide="chevron-right"></i>
+            </button>
+            <span class="rule"></span
+            ><button id="minus" title="Zoom out">
+              <i data-lucide="minus"></i></button
+            ><button id="zoom" title="Reset zoom">100%</button
+            ><button id="plus" title="Zoom in">
+              <i data-lucide="plus"></i></button
+            ><button id="fit" title="Expand workspace">
+              <i data-lucide="maximize"></i>
+            </button>
+            <div class="spacer"></div>
+            <button id="highlight" aria-pressed="true">
+              <i data-lucide="highlighter"></i>Highlights</button
+            ><span class="rule"></span
+            ><button id="sync" aria-pressed="true">
+              <i data-lucide="link-2"></i>Sync scroll
+            </button>
+          </div>
+          <div class="documents">
+            <section>
+              <div class="dochead" id="old"></div>
+              <div id="left" class="paper"></div>
+            </section>
+            <section>
+              <div class="dochead" id="updated"></div>
+              <div id="right" class="paper"></div>
+            </section>
+          </div>
+          <div class="review">
+            <button id="score"></button
+            ><button id="diff" hidden>Text differences</button>
+            <div class="spacer"></div>
+            <button id="note"></button
+            ><button id="correct" class="border">
+              <i data-lucide="pencil-line"></i>Correct</button
+            ><button id="confirm" class="primary"></button>
+          </div>
+        </div>
+        <div id="movement" hidden></div>
+      </main>
+    </div>
+    <dialog id="dialog">
+      <div class="dialoghead">
+        <h2 id="heading"></h2>
+        <button title="Close" id="close"><i data-lucide="x"></i></button>
+      </div>
+      <div id="form"></div>
+      <p id="error" role="alert"></p>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

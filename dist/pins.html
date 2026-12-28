@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A hearing brief that keeps evidence references aligned when the bundle changes."><title>PagePin | Hearing brief</title><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script></head><body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">§</span><span>PagePin<small> LITIGATION TOOLS</small></span></div><span class="badge">PRIVATE PROTOTYPE</span></header>
+<main>
+<section class="intro"><div class="kicker">LITIGATION WORKSPACE</div><h1>Hearing brief</h1><p>Pin an argument to the evidence itself, not just the page number.</p></section>
+<section class="toolbar" aria-label="Bundle versions"><div><strong id="matter">Riverbend Trading v. Cedar Works</strong><div class="caption" id="meta"></div></div><div class="actions"><button id="insert" class="primary">Insert 10 pages</button><button id="review">Try a missing page</button><button id="reset">Reset demo</button></div></section>
+<div id="pdfBar" class="pdfbar" hidden><div><strong>Try your own PDFs</strong><p>Files stay in this tab. Use test documents, not confidential case files.</p></div><div class="actions"><button id="base">Open original PDF</button><button id="revised" disabled>Open revised PDF</button></div><input id="pick" type="file" accept="application/pdf,.pdf" hidden></div>
+<p id="note" class="notice" role="status" aria-live="polite"></p>
+<div class="workspace">
+<section class="panel" aria-labelledby="briefHeading"><div class="panel-head"><div><div class="kicker">COUNSEL’S NOTES</div><h2 id="briefHeading">Arguments &amp; evidence</h2></div><span id="count" class="pill"></span></div><div id="pins" class="pinlist"></div>
+<form id="pinform"><label for="argument">Pin a note to the open page</label><div class="inputrow"><input id="argument" placeholder="What does this page support?" required maxlength="240"><button type="submit" class="primary">Pin</button></div></form></section>
+<section class="panel viewer" aria-labelledby="viewerHeading"><div class="panel-head"><div><div class="kicker">CASE BUNDLE</div><h2 id="viewerHeading">Evidence preview</h2></div><div class="pagination"><button id="prev" aria-label="Previous page">Prev</button><output id="pageno">2 / 8</output><button id="next" aria-label="Next page">Next</button></div></div><div id="document" class="document"></div></section></div>
+<footer>Prototype · Sample materials are fictional · Changes are cleared when you reload.</footer>
+</main></body></html>
