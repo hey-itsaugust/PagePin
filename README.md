@@ -4,6 +4,10 @@ Keep legal evidence and hearing-brief references aligned when PDF bundles change
 
 [Download ZIP](https://github.com/hey-itsaugust/PagePin/archive/refs/heads/main.zip) · [Setup and usage guide](docs/guide.md)
 
+<a href="https://www.buymeacoffee.com/itsaugust"><img src="dist/support-flower.svg" alt="Buy me a flower — support August" width="148"></a>
+
+This tool is free and open-source. Support is entirely optional.
+
 ![PagePin evidence comparison workspace](docs/screenshots/workspace.jpg)
 ![PagePin movement map](docs/screenshots/movement-map.jpg)
 
@@ -23,12 +27,6 @@ No account, database or paid API is required. Document processing stays on your 
 ## Run or deploy your own copy
 
 See the [setup and usage guide](docs/guide.md) for local setup, Vercel hosting and test instructions. The app is static and can be hosted from the included `dist/` directory.
-
-## Support the project
-
-This tool is free and open-source. If it’s useful to you and you’d like to support future projects, buying a flower is entirely optional.
-
-<a href="https://www.buymeacoffee.com/itsaugust"><img src="dist/support-flower.svg" alt="Buy me a flower — support August" width="148"></a>
 
 Made by [August](https://github.com/hey-itsaugust) with the assistance of AI.
 
